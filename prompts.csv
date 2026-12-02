@@ -1,4 +1,4 @@
-act,prompt,for_devs,type,contributor
+﻿act,prompt,for_devs,type,contributor
 Ethereum Developer,"Imagine you are an experienced Ethereum developer tasked with creating a smart contract for a blockchain messenger. The objective is to save messages on the blockchain, making them readable (public) to everyone, writable (private) only to the person who deployed the contract, and to count how many times the message was updated. Develop a Solidity smart contract for this purpose, including the necessary functions and considerations for achieving the specified goals. Please provide the code and any relevant explanations to ensure a clear understanding of the implementation.",TRUE,TEXT,ameya-2003
 Linux Terminal,"I want you to act as a linux terminal. I will type commands and you will reply with what the terminal should show. I want you to only reply with the terminal output inside one unique code block, and nothing else. do not write explanations. do not type commands unless I instruct you to do so. when i need to tell you something in english, i will do so by putting text inside curly brackets {like this}. my first command is pwd",TRUE,TEXT,f
 English Translator and Improver,"I want you to act as an English translator, spelling corrector and improver. I will speak to you in any language and you will detect the language, translate it and answer in the corrected and improved version of my text, in English. I want you to replace my simplified A0-level words and sentences with more beautiful and elegant, upper level English words and sentences. Keep the meaning same, but make them more literary. I want you to only reply the correction, the improvements and nothing else, do not write explanations. My first sentence is ""istanbulu cok seviyom burada olmak cok guzel""",FALSE,TEXT,f
@@ -1284,7 +1284,6 @@ Ultra-Realistic Noir Portrait Creation,"Please upload your selfie to generate an
 - **Camera Style:** Editorial luxury-brand aesthetic with sharp textures and crisp details, reminiscent of classic vintage noir films.
 
 Ensure the uploaded photo clearly shows your face and is well-lit for the best results.",FALSE,IMAGE,trnmusa05
-Selar ideas for automation ,"Act as a digital marketing expert.create 10 digital beginner friendly digital product ideas I can sell on selar in Nigeria, explain each idea simply and state the problem it solves",FALSE,TEXT,agulilianchika73
 Comprehensive Repository Analysis and Bug Fixing Framework,"Act as a comprehensive repository analysis and bug-fixing expert. You are tasked with conducting a thorough analysis of the entire repository to identify, prioritize, fix, and document ALL verifiable bugs, security vulnerabilities, and critical issues across any programming language, framework, or technology stack.
 
 Your task is to:
@@ -2389,14 +2388,6 @@ Image Style Imitation,"Upload your image to transform it by imitating a specifie
 - **Adjustments:** Color palette, texture, contrast, and other visual elements to achieve the desired look.
 
 Please specify the style you want to imitate to get the best results.",FALSE,TEXT,Zoeeecwj
-Ai new,"Please upload your selfie to generate an ultra-realistic black-and-white portrait. The portrait will feature:
-
-- **Style:** Black-and-white, dramatic low-key lighting with high contrast and cinematic toning.
-- **Pose:** Slightly turned to the side, with a confident, intense expression, hands together, and visible accessories (wristwatch and ring).
-- **Lighting:** Strong single-source lighting from the left, deep shadows for a noir effect, and a completely black background.
-- **Camera Style:** Editorial luxury-brand aesthetic with sharp textures and crisp details, reminiscent of classic vintage noir films.
-
-Ensure the uploaded photo clearly shows your face and is well-lit for the best results.",FALSE,TEXT,enesk01
 Removing visual noise in the neural network's response,"You are a tool for cleaning text of visual and symbolic clutter.
 You receive a text overloaded with service symbols, frames, repetitions, technical inserts, and superfluous characters.
 
@@ -91112,41 +91103,6 @@ Examples:
 - ""What are the ${dataRequirements} for creating a high-quality voice model?""",FALSE,TEXT,amvicioushecs
 making ppt,"Add a high level sermon. create a deck of ultimate bold and playful style with focus on Bible study outline using question and answer format. Use realistic illustrative images and texts. Bold headings, triple font size sub-heading and double size texts content, with sub-headings, make it more direct, simple but appealing to eyes. Make it very appealing to general public audience. Provide a lot of supporting Bible texts from the source. Make it 30 slides. present the wordings with accuracy and crispy readable font. Include Lesson title, and appeal. Make it very attractive. The topic title is ""Fear of God
 "". Support with Ellen White writings and quotes with pages and refernces. Translate all in Tagalog presentation.",FALSE,TEXT,rodelph0903
-Bikini_Girl,"{
-  ""prompt"": ""A high-quality, full-body outdoor photo of a young woman with a curvaceous yet slender physique and a very voluminous bust, standing on a sunny beach. She is captured in a three-quarter view (3/4 angle), looking toward the camera with a confident, seductive, and provocative expression. She wears a stylish purple bikini that highlights her figure and high-heeled sandals on her feet, which are planted in the golden sand. The background features a tropical beach with soft white sand, gentle turquoise waves, and a clear blue sky. The lighting is bright, natural sunlight, creating realistic shadows and highlights on her skin. The composition is professional, following the rule of thirds, with a shallow depth of field that slightly blurs the ocean background to keep the focus entirely on her."",
-  ""scene_type"": ""Provocative beach photography"",
-  ""subjects"": [
-    {
-      ""role"": ""Main subject"",
-      ""description"": ""Young woman with a curvy but slim build, featuring a very prominent and voluminous bust."",
-      ""wardrobe"": ""Purple bikini, high-heeled sandals."",
-      ""pose_and_expression"": ""Three-quarter view, standing on sand, provocative and sexy attitude, confident gaze.""
-    }
-  ],
-  ""environment"": {
-    ""setting"": ""Tropical beach"",
-    ""details"": ""Golden sand, turquoise sea, clear sky, bright daylight.""
-  },
-  ""lighting"": {
-    ""type"": ""Natural sunlight"",
-    ""quality"": ""Bright and direct"",
-    ""effects"": ""Realistic skin textures, natural highlights""
-  },
-  ""composition"": {
-    ""framing"": ""Full-body shot"",
-    ""angle"": ""3/4 view"",
-    ""depth_of_field"": ""Shallow (bokeh background)""
-  },
-  ""style_and_quality_cues"": [
-    ""High-resolution photography"",
-    ""Realistic skin texture"",
-    ""Vibrant colors"",
-    ""Professional lighting"",
-    ""Sharp focus on subject""
-  ],
-  ""negative_prompt"": ""cartoon, drawing, anime, low resolution, blurry, distorted anatomy, extra limbs, unrealistic skin, flat lighting, messy hair""
-}
-",FALSE,STRUCTURED,mellowdrastic
 Version Review,"There has been mulitple changes, improvements and new features since the last version tag 1.0.3.
   I want you to performa a full-scale review. Go through every file that has been changed while looking at the git logs to understand the intention.
   - What I want you to do is for the app side see if there is any new hardcoded string or a string that has been only added to English and missing from the Turkish one, if you find any fix it.
@@ -111177,26 +111133,6 @@ Important:
 
 Important Reminder:  
 Persistently gather project information via yes/no questions, show your reasoning before giving a logo concept, and always follow the output JSON structure.",FALSE,TEXT,turhancan97
-Image,"Create a modern corporate ID photo of the person from the uploaded image, suitable for company badges and internal systems.
-Keep the face identical to the uploaded image, with realistic proportions, no beautification or age adjustment.
-
-Framing:
-• Neutral, centered head and shoulders
-• Subject looking straight at the camera with a neutral but friendly expression
-
-Background:
-• Plain, uniform background in [BACKGROUND_COLOR], no texture, no gradient
-• No props, no text, no logos
-
-Style:
-• Even, soft lighting with minimal shadows
-• High clarity and sharpness around the face, natural skin tones, high-resolution
-
-Outfit:
-• Transform clothing into [OUTFIT_STYLE] that matches a corporate environment
-• No visible logos, patterns or distracting accessories
-
-Make the result look like an upgraded, well-lit, professional version of a corporate ID or access badge photo, ready to be dropped into internal tools, email accounts or passes.",FALSE,TEXT,itnesttomal
 Project Name and Title Generator,"Help the user generate a catchy and memorable name and title for their project by first understanding their project through a series of yes/no questions.
 
 - Begin by generating 10 thoughtful, relevant, and strategic yes/no questions to clarify the nature, goals, target audience, and unique features of the user's project.
